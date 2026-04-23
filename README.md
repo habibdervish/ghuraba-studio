@@ -1,10 +1,10 @@
 <table width="100%">
   <tr>
     <td align="left" width="120">
-      <img src="apps/web/public/logos/opencut/icon.svg" alt="OpenCut Logo" width="100" />
+      <img src="apps/web/public/logos/ghuraba/logo.png" alt="Ghuraba Studio Logo" width="100" />
     </td>
     <td align="right">
-      <h1>OpenCut</h1>
+      <h1>Ghuraba Studio</h1>
       <h3 style="margin-top: -10px;">A free, open-source video editor for web, desktop, and mobile.</h3>
     </td>
   </tr>
@@ -12,7 +12,7 @@
 
 ## Sponsors
 
-Thanks to [Vercel](https://vercel.com?utm_source=github-opencut&utm_campaign=oss) and [fal.ai](https://fal.ai?utm_source=github-opencut&utm_campaign=oss) for their support of open-source software.
+Thanks to [Vercel](https://vercel.com?utm_source=github-ghuraba-studio&utm_campaign=oss) and [fal.ai](https://fal.ai?utm_source=github-ghuraba-studio&utm_campaign=oss) for their support of open-source software.
 
 <a href="https://vercel.com/oss">
   <img alt="Vercel OSS Program" src="https://vercel.com/oss/program-badge.svg" />
@@ -115,7 +115,7 @@ cargo install cargo-watch
 
    ```bash
    cd apps/web
-   bun link opencut-wasm
+   bun link ghuraba-wasm
    ```
 
 4. Rebuild on changes while you work:
@@ -128,7 +128,7 @@ To switch `apps/web` back to the published package, run:
 
 ```bash
 cd apps/web
-bun add opencut-wasm
+bun add ghuraba-wasm
 ```
 
 ### Self-Hosting with Docker
@@ -151,7 +151,7 @@ We welcome contributions! While we're actively developing and refactoring certai
 
 See our [Contributing Guide](.github/CONTRIBUTING.md) for detailed setup instructions, development guidelines, and complete focus area guidance.
 
-**Quick start for contributors:**
+**Quick start for contributors:** 
 
 - Fork the repo and clone locally
 - Follow the setup instructions in CONTRIBUTING.md
@@ -164,4 +164,4 @@ See our [Contributing Guide](.github/CONTRIBUTING.md) for detailed setup instruc
 
 ---
 
-![Star History Chart](https://api.star-history.com/svg?repos=opencut-app/opencut&type=Date)
+![Star History Chart](https://api.star-history.com/svg?repos=ghuraba-studio/ghuraba-studio&type=Date)
